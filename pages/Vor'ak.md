@@ -2,8 +2,7 @@
 - [[Firepox]] plague -
 	- Firepox is a near-certain death sentence. The name comes from the small blooming sores it causes, which cover the entire body. The skin of a firepox sufferer swells and cracks and features many pustules and blisters. The disease also includes a high fever. Spellcasters combust upon death
 - [[Elderglass]].
-	- It resembles glass, though it varies wildly in appearance, with everything from dark shades of scarlet to luminescent shades that glimmer even after dark. Elderglass is, to the best of knowledge, indestructible, yet has proven versatile in its use. Braided fibers of Elderglass are flexible enough to form rope bridges that span chasms that engineers would be hard pressed to cover. Massive towers of Elderglass also stretch into the sky, impervious to even the harshest 
-	  	  winds and storms. Some Elderglass, like that found in absorbs light by day and glows in the evening when the sun sets, during the time known as Elderlight. The methods of creating Elderglass - or even manipulating - is currently beyond the knowledge of all mortal races.
+	- It resembles glass, though it varies wildly in appearance, with everything from dark shades of scarlet to luminescent shades that glimmer even after dark. Elderglass is, to the best of knowledge, indestructible, yet has proven versatile in its use. Braided fibers of Elderglass are flexible enough to form rope bridges that span chasms that engineers would be hard pressed to cover. Massive towers of Elderglass also stretch into the sky, impervious to even the harshest winds and storms. Some Elderglass, like that found in absorbs light by day and glows in the evening when the sun sets, during the time known as Elderlight. The methods of creating Elderglass - or even manipulating - is currently beyond the knowledge of all mortal races.
 	- Possibly predates the empire.
 - [[Aratin Empire]]
 	- Vor'ak is the land of the Emperor, [[Metrol]] was once the northern half. The people of Vor'ak look back fondly on the Empire, and view the current age as the fall of order. While surrounded by enemies from both the south and west, and no military might to speak off Vor'ak sustains only through the defenses left by the elders.
@@ -23,7 +22,7 @@
 		- #+BEGIN_QUOTE
 		  "Heavy is the head that holds the crown."
 		  #+END_QUOTE
-		- The Emperor was from Vor'ak and his spirit still remains. Those of power and authority who cross the border feel the call of the Crown of Stars, a crown that makes them infused with the lives and memories of all kings before them.
+		- The Emperor was from Vor'ak and his spirit still remains. Those of power and authority who cross the border feel the call of the [[Crown of Stars]], a crown that makes them infused with the lives and memories of all kings before them.
 	- **The King's Dark Lanterns**
 		- #+BEGIN_QUOTE
 		  "Before he was the Emperor, he was our king."

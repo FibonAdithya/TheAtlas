@@ -1,0 +1,1 @@
+The runebound are individuals who tied to a manifestation of a partifcular rune. There is one runebound for each rune. Each can only draw from the rune they are bound to, but the [[Runelord]]s can use them all.

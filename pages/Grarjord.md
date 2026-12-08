@@ -13,9 +13,7 @@
 	- Seen as pragmatic but untrustworthy by some nations.
 - 3 Truths -
 	- <b> Spluttering Industry </b>
-		- #+BEGIN_QUOTE
-		  "It rattles like a dying dragon and breathes more soot than air, but it’s Grarjordian. I’d rather trust a gear that might fail than a Guild contract that’s designed to.""
-		  #+END_QUOTE
+		- "It rattles like a dying dragon and breathes more soot than air, but it’s Grarjordian. I’d rather trust a gear that might fail than a Guild contract that’s designed to."
 		- To avoid over-reliance on [[Metrol]] and the [[Wyrdmarked guilds]] , the King has commissioned state-run industrial hubs.  Because Grarjord lacks the refined bloodline-monopolies of the Guilds, their machinery is often "crude" or experimental. They trade efficiency for independence. This leads to frequent industrial accidents, "Elusium leaks", and a black market for stolen Guild secrets.
 	- <b> The Sword becomes the Pen</b>
 		- #+BEGIN_QUOTE

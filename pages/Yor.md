@@ -14,4 +14,5 @@
 - [[The Ice Caves]]
 -
 - <h2>Truths</h2>
-	- **Powerful Shamans**
+	- **Powerful Shamans protect**
+		- Though [[Shaman]]s are viewed with fear in Yor it is a neccesity for the villages/towns to survive.

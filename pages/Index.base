@@ -1,0 +1,48 @@
+views:
+  - type: table
+    name: NPCs
+    filters:
+      and:
+        - note.type == "npc"
+    order:
+      - file.name
+      - location
+      - faction
+      - status
+    sort:
+      - property: location
+        direction: ASC
+  - type: table
+    name: Locations
+    filters:
+      and:
+        - note.type == "location"
+    order:
+      - file.name
+      - region
+    sort:
+      - property: region
+        direction: ASC
+  - type: table
+    name: Factions
+    filters:
+      and:
+        - note.type == "faction"
+    order:
+      - file.name
+      - leader
+      - base
+      - status
+  - type: table
+    name: Sessions
+    filters:
+      and:
+        - note.type == "session"
+    order:
+      - file.name
+      - campaign
+      - session
+      - date
+    sort:
+      - property: date
+        direction: DESC

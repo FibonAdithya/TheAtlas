@@ -1,6 +1,6 @@
 ---
 type: adventure
-campaign: 
+campaign:
 status: planned
 ---
 

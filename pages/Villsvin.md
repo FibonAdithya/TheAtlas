@@ -1,0 +1,7 @@
+- Husband of the [[Wolf Mother]]. His animal is the boar.
+- A warrior and stalker. He stalks his prey back to their group before leaping into the fray and slaying them all with his axe. If invited, he won't attack. There is no honour in it.
+- Used to be the lieutenant of [[Throkkoff]], but defected because he fell in love with the Wolf Mother.
+- [[Runebound]] (Uruz). 
+- One of the two most popular stories for the origin of [[Havamal]]: inviting him to the campfire will keep him from attacking your group.
+- Weapon is [[Wolfsbane]]
+- Villsvin, the Boar Luitenant, Wolf Friend, Child of Winter, Weilder of Wolfsbane

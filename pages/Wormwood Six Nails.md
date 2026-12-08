@@ -1,0 +1,1 @@
+Has 6 nails in him. Each gives him a different power. Think steel inquisitors (mistborn)
